@@ -4,23 +4,27 @@ Scan Clan is a free document scanner app for Android, iOS, Windows, macOS, Linux
 
 ### Is Scan Clan free?
 
-Yes. Every feature is free to use. There is no subscription, no paywall, no trial and no advertising.
+Yes. Every feature is free to use, and so is the account. There is no subscription, no paywall, no trial and no advertising.
 
 ### Do I need an account?
 
-No. Scan Clan scans, edits and exports documents without an account, and everything stays on your device. An account exists only so your library can be backed up and reach your other devices.
+Yes. A Scan Clan account is required to create documents. It is free to make, and it is what keeps your documents safe: they live in your account rather than only on one phone, so they reach your other devices and survive a phone you lose or replace.
+
+### How much storage do I get?
+
+Every account includes 500 MB, free. If you need more than that, write to [support@spirikle.com](mailto:support@spirikle.com) and we will sort it out.
 
 ### What does Scan Clan use my Google account for?
 
-Only to create and identify your Scan Clan account. We request your name, e-mail address and profile picture. Scan Clan does not read, send or manage anything else in your Google Account.
+Only to create and identify your Scan Clan account. We request your name, e-mail address and profile picture. Scan Clan does not read, send or manage anything else in your Google Account. You can also make an account with an e-mail address and password instead.
 
 ### How do I delete my account and my data?
 
-Open Settings in the app and choose to delete your account. That removes the account and the documents stored with it. Documents that were never backed up live only on your device, so removing the app removes them.
+Write to [support@spirikle.com](mailto:support@spirikle.com) from the address on the account and ask us to delete it. We remove the account and everything stored with it.
 
 ### Where are my documents stored?
 
-On your device, always. If you are signed in, they are also backed up to your account so they reach your other devices. Scans you make while signed out are never uploaded.
+In your Scan Clan account, and on the device you are using. Keeping them in the account is what lets them reach your other devices and outlive any single phone.
 
 ### Which platforms does it run on?
 
@@ -36,7 +40,7 @@ Write to [support@spirikle.com](mailto:support@spirikle.com), or use Settings th
 
 ## Where do I read the legal documents?
 
-The [Privacy Policy](/privacy-policy) and the [Terms of Use](/terms-and-conditions) are published here in full, and the same text is readable inside the app under Settings.
+The [Privacy Policy](/privacy-policy/) and the [Terms of Use](/terms-and-conditions/) are published here in full, and the same text is readable inside the app under Settings.
 
 ---
 

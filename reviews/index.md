@@ -22,7 +22,7 @@ Settings, then Contact us, or write to [support@spirikle.com](mailto:support@spi
 
 ## Something wrong instead?
 
-If a scan came out badly, an export failed or a document went missing, please tell us before you rate it. A bug report we can reproduce is worth more than a star, and we would rather fix it. The [FAQ](/faq) covers the common ones, and [support@spirikle.com](mailto:support@spirikle.com) reaches us directly.
+If a scan came out badly, an export failed or a document went missing, please tell us before you rate it. A bug report we can reproduce is worth more than a star, and we would rather fix it. The [FAQ](/faq/) covers the common ones, and [support@spirikle.com](mailto:support@spirikle.com) reaches us directly.
 
 ---
 

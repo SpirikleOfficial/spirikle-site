@@ -72,19 +72,19 @@ Lock a shared PDF with AES-256 encryption so it needs a password to open.
 
 Send to any app on your device, or export to your files.
 
-### Works offline
+### Processed on your device
 
-Scanning, editing and exporting need no connection and no account.
+Edge detection, filters, cropping and text recognition all run on the device in front of you, not on a server.
 
 ### Delete everything, on your terms
 
-Remove your account and everything stored with it from Settings, whenever you want.
+Ask us to delete your account and everything stored with it at any time, at [support@spirikle.com](mailto:support@spirikle.com).
 
 ## Across your devices
 
-### Optional cloud backup
+### Your library, kept safe
 
-Sign in and your library is backed up and reaches your other devices. Stay signed out and nothing leaves the phone.
+Documents live in your Scan Clan account, so they reach your other devices and survive a phone you lose or replace. 500 MB of storage is included, free.
 
 ### Android, iOS, desktop and web
 

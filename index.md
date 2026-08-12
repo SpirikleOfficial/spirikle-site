@@ -2,6 +2,8 @@
 
 **Scan Clan is a free document scanner app.** It turns the camera on your phone into a scanner: point it at a page, and Scan Clan finds the edges, straightens the shot, cleans up the lighting and turns it into a PDF you can sign, protect and share.
 
+Scan Clan is built by Abhishek Chauhan and published by Spirikle. A Scan Clan account is required, and it is free: your documents are kept in your account so they survive a lost phone and reach every device you use, with 500 MB of storage included. You can sign in with Google or with an e-mail address and password. From Google we request only your name, e-mail address and profile picture, and nothing else. Read the [Privacy Policy](/privacy-policy/) and the [Terms of Use](/terms-and-conditions/).
+
 [Get it on Google Play](https://play.google.com/store/apps/details?id=com.spirikle.scanclan) · [See what it does](#features)
 
 ## How it works
@@ -54,9 +56,9 @@ Bring in photos and existing PDFs and edit them alongside anything you scan.
 
 ### Your library, on every device
 
-Sign in and your documents follow you. Stay signed out and everything simply stays on the device.
+Every document is kept in your account, so it follows you to your other devices and survives a lost phone. 500 MB of storage is included, free.
 
-[See every feature in detail](/features)
+[See every feature in detail](/features/)
 
 ## The same page, four ways
 
@@ -76,27 +78,32 @@ Scan Clan is on Android and iOS, on Windows, macOS and Linux, and in the browser
 
 ## About Scan Clan
 
-Scan Clan exists to replace the office scanner for the documents people actually need to send: a signed form, an ID, a receipt, a page of notes. Finding the page in the photo, straightening it, cleaning it up and building the PDF all happen on your own device, so a scan takes a few seconds instead of a trip to a machine. Scan Clan is published by Spirikle and is free to use, with no subscription and no advertising.
+Scan Clan exists to replace the office scanner for the documents people actually need to send: a signed form, an ID, a receipt, a page of notes. Finding the page in the photo, straightening it, cleaning it up and building the PDF all happen on your own device, so a scan takes a few seconds instead of a trip to a machine.
+
+Scan Clan was built by **Abhishek Chauhan**, its founder and owner, and is published by Spirikle. It is free to use, with no subscription and no advertising.
 
 ## Your account and Google sign-in
 
-Scan Clan works without an account. If you choose to sign in, with Google or with an e-mail address and password, your documents are backed up to your own account so they reach your other devices.
+A Scan Clan account is required to create documents, and it is free to make. Your documents are kept in your account rather than only on one phone, which is what lets them reach your other devices and survive a device you lose or replace. Every account includes **500 MB of storage**. If you need more than that, write to [support@spirikle.com](mailto:support@spirikle.com) and we will sort it out.
 
-**Signing in with Google is used only to create and identify your Scan Clan account. We request your name, e-mail address and profile picture, and nothing else.** Scan Clan does not read, send or manage anything else in your Google Account. You can delete your account and everything stored with it from **Settings** in the app at any time. What we collect and why is set out in full in the [Privacy Policy](/privacy-policy).
+You can create that account with Google, or with an e-mail address and a password. **When you use Google, we request your name, e-mail address and profile picture, and nothing else.** Scan Clan does not read, send or manage anything else in your Google Account.
+
+If you want your account and everything stored with it deleted, write to [support@spirikle.com](mailto:support@spirikle.com) and we will delete it. What we collect and why is set out in full in the [Privacy Policy](/privacy-policy/).
 
 **Free forever: $0.** Every feature, on every platform, with no advertising.
 
+- A free account with 500 MB of storage
 - Unlimited scans and documents
 - All twelve filters and every PDF tool
 - Signatures, watermarks and encrypted export
-- Cloud backup across your devices
+- Sync across all your devices
 - No subscription, no trial, no ads
 
 [Get it on Google Play](https://play.google.com/store/apps/details?id=com.spirikle.scanclan)
 
-[Why it is free](/pricing)
+[Why it is free](/pricing/)
 
-> **Need a hand?** The [FAQ](/faq) answers the common questions, and questions, bug reports and feature requests all go to [support@spirikle.com](mailto:support@spirikle.com). See [support](/support).
+> **Need a hand?** The [FAQ](/faq/) answers the common questions, and questions, bug reports and feature requests all go to [support@spirikle.com](mailto:support@spirikle.com). See [support](/support/).
 
 ---
 
