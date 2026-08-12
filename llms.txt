@@ -1,0 +1,22 @@
+# Scan Clan
+
+> Scan Clan is a free document scanner app. Capture a page with your camera, clean it up, build a PDF, sign it, protect it and sync it across your devices. Free, with no advertising. Published by Spirikle.
+
+Every page on this site is also published as Markdown at the same path with
+`index.md` appended.
+
+## Pages
+
+- [Scan Clan](https://spirikle.com/index.md): Scan Clan is a free document scanner app. Capture a page with your camera, clean it up, build a PDF, sign it, protect it and sync it across your devices. No ads, no subscription.
+- [Features](https://spirikle.com/features/index.md): Everything Scan Clan does: live edge detection, twelve filters, OCR text recognition, PDF merge, split and compress, signatures, watermarks and AES-256 protected export.
+- [Pricing](https://spirikle.com/pricing/index.md): Scan Clan is free. Every feature, on every platform, with no subscription, no one-off purchase, no trial and no advertising.
+- [Frequently asked questions](https://spirikle.com/faq/index.md): Answers about Scan Clan: whether it is free, whether you need an account, what Google sign-in is used for, how to delete your data, and which platforms it runs on.
+- [Reviews](https://spirikle.com/reviews/index.md): Read real Scan Clan reviews on Google Play, and the ways to tell us what you think of the app.
+- [Support](https://spirikle.com/support/index.md): Help with Scan Clan, the free document scanner app: how to reach us, how to delete your account and data, and where to read the legal documents.
+- [Privacy Policy](https://spirikle.com/privacy-policy/index.md): How Scan Clan, the free document scanner app, collects, uses and protects your information.
+- [Terms of Use](https://spirikle.com/terms-and-conditions/index.md): The terms you agree to when you use Scan Clan, the free document scanner app.
+
+## Contact
+
+- Support: support@spirikle.com
+- Google Play: https://play.google.com/store/apps/details?id=com.spirikle.scanclan
