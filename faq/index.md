@@ -1,6 +1,6 @@
 # Frequently asked questions
 
-Scan Clan is a free document scanner app for Android, iOS, Windows, macOS, Linux and the web. If your question is not here, write to [support@spirikle.com.](mailto:support@spirikle.com.)
+Scan Clan is a free document scanner app for Android, iOS, Windows, macOS, Linux and the web. If your question is not here, write to [support@spirikle.com](mailto:support@spirikle.com).
 
 ### Is Scan Clan free?
 

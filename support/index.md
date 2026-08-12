@@ -1,12 +1,12 @@
 # Support
 
-Scan Clan is a free document scanner app. If something is not working, or you want a feature that is not there yet, write to [support@spirikle.com.](mailto:support@spirikle.com.) That address reaches the people who build it.
+Scan Clan is a free document scanner app. If something is not working, or you want a feature that is not there yet, write to [support@spirikle.com](mailto:support@spirikle.com). That address reaches the people who build it.
 
 ## Getting help
 
 ### E-mail us
 
-[support@spirikle.com.](mailto:support@spirikle.com.) Tell us the platform, and what you did just before it went wrong. That is usually enough for us to reproduce it.
+[support@spirikle.com](mailto:support@spirikle.com). Tell us the platform, and what you did just before it went wrong. That is usually enough for us to reproduce it.
 
 ### From inside the app
 

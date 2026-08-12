@@ -18,7 +18,7 @@ Settings, then Rate us. Scan Clan asks how it is doing and takes you to the stor
 
 ### Straight to us
 
-Settings, then Contact us, or write to [support@spirikle.com.](mailto:support@spirikle.com.) Every message is read by the people who build the app.
+Settings, then Contact us, or write to [support@spirikle.com](mailto:support@spirikle.com). Every message is read by the people who build the app.
 
 ## Something wrong instead?
 

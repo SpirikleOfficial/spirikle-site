@@ -96,7 +96,7 @@ Scan Clan works without an account. If you choose to sign in, with Google or wit
 
 [Why it is free](/pricing)
 
-> **Need a hand?** The [FAQ](/faq) answers the common questions, and questions, bug reports and feature requests all go to [support@spirikle.com.](mailto:support@spirikle.com.) See [support](/support).
+> **Need a hand?** The [FAQ](/faq) answers the common questions, and questions, bug reports and feature requests all go to [support@spirikle.com](mailto:support@spirikle.com). See [support](/support).
 
 ---
 
