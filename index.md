@@ -4,6 +4,18 @@
 
 Scan Clan is built by Abhishek Chauhan and published by Spirikle. A Scan Clan account is required, and it is free: your documents are kept in your account so they survive a lost phone and reach every device you use, with 500 MB of storage included. You can sign in with Google or with an e-mail address and password. From Google we request only your name, e-mail address and profile picture, and nothing else. Read the [Privacy Policy](/privacy-policy/) and the [Terms of Use](/terms-and-conditions/).
 
+![High-quality scans, every time: the Scan Clan camera aimed at a printed project proposal, with the corners of the page marked in the viewfinder](https://spirikle.com/img/scanning.jpg)
+
+![Edge detection: the Scan Clan crop screen, with handles on each corner of a detected region of a magazine page](https://spirikle.com/img/edge-detection.jpg)
+
+![Filters to perfect every page: the Scan Clan filter picker showing a magazine page under the Original, Lighten Text, No Shadow and Magic White filters](https://spirikle.com/img/filters.jpg)
+
+![Combine multiple files into one seamless PDF: the Scan Clan combine screen with three documents queued into one, each row draggable](https://spirikle.com/img/combine.jpg)
+
+![Split pages exactly how you need: the Scan Clan split screen with two pages of a magazine ticked, and the two documents they will become](https://spirikle.com/img/split.jpg)
+
+![Pro features for free: the Scan Clan document menu listing edit, tags, signature, password, compress, combine, watermark, split and print](https://spirikle.com/img/free-features.jpg)
+
 [Get it on Google Play](https://play.google.com/store/apps/details?id=com.spirikle.scanclan) · [See what it does](#features)
 
 ## How it works
@@ -59,22 +71,6 @@ Bring in photos and existing PDFs and edit them alongside anything you scan.
 Every document is kept in your account, so it follows you to your other devices and survives a lost phone. 500 MB of storage is included, free.
 
 [See every feature in detail](/features/)
-
-## What it looks like
-
-The app on a phone, from the camera to the finished document.
-
-![Point the camera at a page and Scan Clan does the framing.](https://spirikle.com/img/scanning.jpg)
-
-![It finds the edges of the page, and the corners stay draggable when you want them somewhere else.](https://spirikle.com/img/edge-detection.jpg)
-
-![Twelve filters, previewed on your own page before you choose one.](https://spirikle.com/img/filters.jpg)
-
-![Combine several documents into a single PDF, in the order you drag them.](https://spirikle.com/img/combine.jpg)
-
-![Or split one apart, keeping only the pages you need.](https://spirikle.com/img/split.jpg)
-
-![Signatures, watermarks, passwords, compression and printing, none of it behind a purchase.](https://spirikle.com/img/free-features.jpg)
 
 ## The same page, four ways
 

@@ -2,6 +2,18 @@
 
 Scan Clan is a free document scanner app. Here is everything it does today: scanning, cleaning up the page, PDF editing, protected sharing and optional sync, on Android, iOS, Windows, macOS, Linux and the web.
 
+![High-quality scans, every time: the Scan Clan camera aimed at a printed project proposal, with the corners of the page marked in the viewfinder](https://spirikle.com/img/scanning.jpg)
+
+![Edge detection: the Scan Clan crop screen, with handles on each corner of a detected region of a magazine page](https://spirikle.com/img/edge-detection.jpg)
+
+![Filters to perfect every page: the Scan Clan filter picker showing a magazine page under the Original, Lighten Text, No Shadow and Magic White filters](https://spirikle.com/img/filters.jpg)
+
+![Combine multiple files into one seamless PDF: the Scan Clan combine screen with three documents queued into one, each row draggable](https://spirikle.com/img/combine.jpg)
+
+![Split pages exactly how you need: the Scan Clan split screen with two pages of a magazine ticked, and the two documents they will become](https://spirikle.com/img/split.jpg)
+
+![Pro features for free: the Scan Clan document menu listing edit, tags, signature, password, compress, combine, watermark, split and print](https://spirikle.com/img/free-features.jpg)
+
 [Get it on Google Play](https://play.google.com/store/apps/details?id=com.spirikle.scanclan) · [It is free, see pricing](/pricing)
 
 ## Scanning

@@ -212,14 +212,56 @@ p { margin: 0 0 1rem; color: var(--md-on-surface-variant); }
 .shot img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; }
 .shot figcaption { padding: 0.625rem 0.875rem; color: var(--md-on-surface-variant); border-top: 1px solid var(--md-outline-variant); }
 
+/* ---------- hero banner ---------- */
+/* Sits under the hero copy, full width of .inner. No border and no card: the
+   artwork already has its own dark ground and a soft edge, and framing it would
+   fight that. It is the same dark purple in both themes by design — this is the
+   product's own art, not a UI surface, so it does not restate itself in light
+   mode the way the rest of the page does. */
+.hero-banner { display: block; width: 100%; height: auto; margin-top: clamp(2rem, 5vw, 3rem); border-radius: var(--md-shape-lg); }
+
 /* ---------- store mockups ---------- */
 /* Deliberately NOT cropped the way .shot is. These are 1080x2160 and the
    headline is printed across the top of each one, so an object-fit cover into a
    square would throw away the first thing the image says. */
 .mockups { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--mockup-min, 15rem)), 1fr)); }
-.mockup { margin: 0; border: 1px solid var(--md-outline-variant); border-radius: var(--md-shape-lg); overflow: hidden; }
-.mockup img { display: block; width: 100%; height: auto; aspect-ratio: 1 / 2; }
-.mockup figcaption { padding: 0.75rem 0.875rem; color: var(--md-on-surface-variant); border-top: 1px solid var(--md-outline-variant); }
+/* No border and no caption. The artwork already carries its own headline and
+   its own lavender ground with rounded corners, so a card around it framed a
+   frame. The words are still text in the alt attribute. */
+.mockup { display: block; width: 100%; height: auto; aspect-ratio: 1 / 2; border-radius: var(--md-shape-lg); }
+
+/* ---------- slideshow ---------- */
+/* Everything here hangs off .is-slideshow, which ONLY slideshow.js adds, and it
+   adds nothing at all when the reader has asked for reduced motion. So there
+   are two real layouts, not a layout and a broken one:
+     JS, motion ok   -> one slide at a time, rotating for ever, no controls
+     no JS, or calm  -> the grid above: all six at once, nothing moving
+   Both show the whole set, which matters: with no arrows, no dots and no pause
+   button there is no other way to reach slides two through six.
+
+   The slides are stacked by putting every one in the same grid cell rather than
+   by absolute positioning, so the box is exactly as tall as its tallest slide
+   and never needs a hard-coded height. */
+/* No auto inline margin: as a flex child of .slideshow-stage an auto margin
+   eats every pixel of free space and drives the two arrows out to the far edges
+   of the band. The stage centres it already. min-width: 0 lets the slide shrink
+   below the image's intrinsic width, which it must — in the hero the art column
+   is around 400px on a 960px screen, and 20rem plus two arrows does not fit. */
+.mockups.is-slideshow { display: grid; grid-template-columns: 1fr; width: 20rem; max-width: 100%; min-width: 0; }
+.slideshow-stage { display: flex; align-items: center; justify-content: center; gap: clamp(0.5rem, 2vw, 1.5rem); }
+/* .icon-btn is sized around a 1.5rem <svg>; these hold a text glyph, which would
+   otherwise inherit body size and look like stray punctuation. flex: 0 0 auto so
+   the arrows keep their size and the slide is what gives on a narrow screen. */
+.slideshow-arrow { flex: 0 0 auto; font-size: 1.75rem; line-height: 1; }
+.slideshow-arrow:focus-visible { outline: 2px solid var(--md-primary); outline-offset: 2px; }
+.slideshow-col { display: flex; flex-direction: column; min-width: 0; }
+/* The countdown to the next slide. scaleX on a child rather than an animated
+   width: transforms are composited, so this runs off the main thread and cannot
+   be janked by anything else on the page. */
+.slideshow-progress { height: 3px; margin-top: 0.875rem; border-radius: var(--md-shape-full); background: var(--md-outline-variant); overflow: hidden; }
+.slideshow-progress span { display: block; height: 100%; background: var(--md-primary); transform: scaleX(0); transform-origin: left center; }
+.mockups.is-slideshow .mockup { grid-area: 1 / 1; opacity: 0; visibility: hidden; transition: opacity 0.6s ease, visibility 0s linear 0.6s; }
+.mockups.is-slideshow .mockup.is-current { opacity: 1; visibility: visible; transition-delay: 0s; }
 
 /* ---------- pricing ---------- */
 .price-card { max-width: 34rem; margin-inline: auto; text-align: center; padding: clamp(1.75rem, 4vw, 2.5rem); border-radius: var(--md-shape-xl); }
