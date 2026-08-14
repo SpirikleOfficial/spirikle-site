@@ -212,6 +212,15 @@ p { margin: 0 0 1rem; color: var(--md-on-surface-variant); }
 .shot img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; }
 .shot figcaption { padding: 0.625rem 0.875rem; color: var(--md-on-surface-variant); border-top: 1px solid var(--md-outline-variant); }
 
+/* ---------- store mockups ---------- */
+/* Deliberately NOT cropped the way .shot is. These are 1080x2160 and the
+   headline is printed across the top of each one, so an object-fit cover into a
+   square would throw away the first thing the image says. */
+.mockups { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--mockup-min, 15rem)), 1fr)); }
+.mockup { margin: 0; border: 1px solid var(--md-outline-variant); border-radius: var(--md-shape-lg); overflow: hidden; }
+.mockup img { display: block; width: 100%; height: auto; aspect-ratio: 1 / 2; }
+.mockup figcaption { padding: 0.75rem 0.875rem; color: var(--md-on-surface-variant); border-top: 1px solid var(--md-outline-variant); }
+
 /* ---------- pricing ---------- */
 .price-card { max-width: 34rem; margin-inline: auto; text-align: center; padding: clamp(1.75rem, 4vw, 2.5rem); border-radius: var(--md-shape-xl); }
 .price { margin: 0.5rem 0 0.25rem; color: var(--md-on-surface); font-weight: 500; }

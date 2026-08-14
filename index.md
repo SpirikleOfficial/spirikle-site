@@ -60,6 +60,22 @@ Every document is kept in your account, so it follows you to your other devices 
 
 [See every feature in detail](/features/)
 
+## What it looks like
+
+The app on a phone, from the camera to the finished document.
+
+![Point the camera at a page and Scan Clan does the framing.](https://spirikle.com/img/scanning.jpg)
+
+![It finds the edges of the page, and the corners stay draggable when you want them somewhere else.](https://spirikle.com/img/edge-detection.jpg)
+
+![Twelve filters, previewed on your own page before you choose one.](https://spirikle.com/img/filters.jpg)
+
+![Combine several documents into a single PDF, in the order you drag them.](https://spirikle.com/img/combine.jpg)
+
+![Or split one apart, keeping only the pages you need.](https://spirikle.com/img/split.jpg)
+
+![Signatures, watermarks, passwords, compression and printing, none of it behind a purchase.](https://spirikle.com/img/free-features.jpg)
+
 ## The same page, four ways
 
 A filter decides how the finished scan reads: keep the colour of the original, whiten the paper, or drop to pure black and white for the smallest file.
